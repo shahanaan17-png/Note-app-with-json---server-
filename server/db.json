@@ -1,0 +1,27 @@
+{
+  "notes": [
+    {
+      "id": "1",
+      "title": "Team Meeting",
+      "content": "Discuss roadmap and deadlines.",
+      "color": "yellow",
+      "tags": [
+        "work"
+      ],
+      "archived": false,
+      "createdAt": "2026-02-10T10:00:00Z",
+      "updatedAt": "2026-02-10T10:00:00Z"
+    },
+    {
+      "title": "Shahnan",
+      "content": "handsome boy",
+      "color": "green",
+      "tags": [
+        "marlone"
+      ],
+      "archived": false,
+      "createdAt": "2026-12-21T06:17:53.364Z",
+      "updatedAt": "2026-12-21T06:17:53.364Z",
+      "id": "NKgeW_qfbTM"
+    }
+  ]}
